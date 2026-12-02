@@ -6,6 +6,9 @@ MicroPython apps for the GitHub Universe 2026 badge (Badger 2350).
   approvals, shows the agents and their activity, logs focus sessions and
   swaps cards with nearby badges. It runs in demo mode until the badge
   endpoints exist (`apps/pantheon_pocket/BRIDGE.md`).
+- `apps/captain/`: a networking badge. It shows a slideshow about you and
+  The Unreal Lab and a QR code, gives a hot take when shaken, swaps cards
+  with any badge, and switches to party mode in the dark.
 - `apps/comet_drift/`: a game you steer by tilting the badge.
 
 ## Install
