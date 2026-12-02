@@ -68,10 +68,11 @@ def cfg(name, default=""):
 
 
 # ------------------------------------------------------------------ who you are
-NAME = cfg("CONTACT_NAME", "Ishaan Panchaal")
+NAME = cfg("CONTACT_NAME", "Ishan Panchaal")
 NICK = cfg("BADGE_NICK", "Captain")
 ROLE = cfg("BADGE_ROLE", "Founder & CEO")
 ORG = cfg("BADGE_ORG", "The Unreal Lab")
+AFFIL = cfg("BADGE_AFFIL", "Vanguard || TheUNREALLAB")
 TAGLINE = cfg("BADGE_TAGLINE", "We make the unreal real.")
 EVENT = cfg("BADGE_EVENT", "re:Invent 2026")
 SITE = cfg("BADGE_SITE", "https://theunreallab.com")
@@ -517,8 +518,8 @@ def progress_dots(index, count, y):
 def scr_hello(t):
     glitch_text("Hi, I'm %s" % NICK, 44, P["ink"])
     centred(NAME, 82, P["dim"])
-    centred(ROLE, 112, P["a"])
-    glitch_text(ORG, 132, P["ink"])
+    glitch_text(AFFIL, 110, P["a"], BIG if text_w(AFFIL, BIG) <= W - 16 else BODY)
+    centred(ROLE + ", " + ORG, 142, P["ink"])
     centred(TAGLINE, 172, P["c"])
     centred(EVENT, 206, P["faint"])
 

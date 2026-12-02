@@ -15,6 +15,7 @@ CONTACT_LINKEDIN = ""  # handle or full linkedin.com/in/... URL
 BADGE_NICK = "Captain"
 BADGE_ROLE = "Founder & CEO"
 BADGE_ORG = "The Unreal Lab"
+BADGE_AFFIL = "Vanguard || TheUNREALLAB"
 BADGE_TAGLINE = "We make the unreal real."
 BADGE_EVENT = "re:Invent 2026"
 BADGE_SITE = "https://theunreallab.com"
